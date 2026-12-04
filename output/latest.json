@@ -1,13 +1,13 @@
 {
-  "execution_datetime": "2026-12-04 06:04",
+  "execution_datetime": "2026-12-04 19:43",
   "analysis": {
     "us_data_date": "2026-12-03",
     "window_end": "2026-12-03",
     "window_length": 250,
     "eigenvalues_top3": [
-      410.045651,
-      158.782549,
-      109.552232
+      268.538606,
+      173.133598,
+      121.779551
     ],
     "params": {
       "K": 3,
@@ -24,33 +24,33 @@
     },
     "XLY": {
       "prev_close": 121.36,
-      "curr_close": 120.75,
-      "r_cc_pct": -0.5026,
-      "z_U": -0.403903
+      "curr_close": 120.77,
+      "r_cc_pct": -0.4862,
+      "z_U": -0.391158
     },
     "XLP": {
       "prev_close": 91.67,
-      "curr_close": 91.68,
-      "r_cc_pct": 0.0109,
-      "z_U": -0.067153
+      "curr_close": 91.7,
+      "r_cc_pct": 0.0327,
+      "z_U": -0.045464
     },
     "XLE": {
       "prev_close": 63.64,
-      "curr_close": 62.82,
-      "r_cc_pct": -1.2885,
-      "z_U": -0.967963
+      "curr_close": 62.83,
+      "r_cc_pct": -1.2728,
+      "z_U": -0.95744
     },
     "XLF": {
       "prev_close": 57.21,
-      "curr_close": 56.59,
-      "r_cc_pct": -1.0837,
-      "z_U": -1.136565
+      "curr_close": 56.6,
+      "r_cc_pct": -1.0662,
+      "z_U": -1.118928
     },
     "XLV": {
       "prev_close": 183.84,
-      "curr_close": 182.5,
-      "r_cc_pct": -0.7289,
-      "z_U": -0.743956
+      "curr_close": 182.52,
+      "r_cc_pct": -0.718,
+      "z_U": -0.734019
     },
     "XLI": {
       "prev_close": 170.88,
@@ -66,9 +66,9 @@
     },
     "XLRE": {
       "prev_close": 43.79,
-      "curr_close": 43.91,
-      "r_cc_pct": 0.274,
-      "z_U": 0.244789
+      "curr_close": 43.89,
+      "r_cc_pct": 0.2284,
+      "z_U": 0.196041
     },
     "XLK": {
       "prev_close": 164.07,
@@ -78,208 +78,208 @@
     },
     "XLU": {
       "prev_close": 44.5,
-      "curr_close": 44.64,
-      "r_cc_pct": 0.3146,
-      "z_U": 0.2939
+      "curr_close": 44.65,
+      "r_cc_pct": 0.3371,
+      "z_U": 0.316573
     }
   },
   "signals_ranked": {
-    "情報・サービス他": {
-      "signal": 0.252917,
-      "code": "1626",
+    "エネルギー資源": {
+      "signal": 0.289056,
+      "code": "1618",
       "class": "シクリカル",
       "position": "LONG"
-    },
-    "小売": {
-      "signal": 0.239065,
-      "code": "1630",
-      "class": "ニュートラル",
-      "position": "LONG"
-    },
-    "食品": {
-      "signal": 0.176132,
-      "code": "1617",
-      "class": "ディフェンシブ",
-      "position": "LONG"
-    },
-    "不動産": {
-      "signal": 0.144402,
-      "code": "1633",
-      "class": "ニュートラル",
-      "position": "LONG"
-    },
-    "医薬品": {
-      "signal": 0.044261,
-      "code": "1621",
-      "class": "ディフェンシブ",
-      "position": "LONG"
-    },
-    "自動車・輸送機": {
-      "signal": -0.082618,
-      "code": "1622",
-      "class": "シクリカル",
-      "position": "-"
     },
     "素材・化学": {
-      "signal": -0.109927,
+      "signal": 0.234367,
       "code": "1620",
       "class": "シクリカル",
-      "position": "-"
+      "position": "LONG"
     },
-    "電機・精密": {
-      "signal": -0.133472,
-      "code": "1625",
-      "class": "シクリカル",
-      "position": "-"
-    },
-    "電力・ガス": {
-      "signal": -0.212475,
-      "code": "1627",
-      "class": "ディフェンシブ",
-      "position": "-"
-    },
-    "運輸・物流": {
-      "signal": -0.21422,
-      "code": "1628",
+    "商社・卸売": {
+      "signal": 0.204786,
+      "code": "1629",
       "class": "ニュートラル",
-      "position": "-"
+      "position": "LONG"
     },
     "機械": {
-      "signal": -0.215469,
+      "signal": 0.19158,
       "code": "1624",
+      "class": "シクリカル",
+      "position": "LONG"
+    },
+    "電機・精密": {
+      "signal": 0.182768,
+      "code": "1625",
+      "class": "シクリカル",
+      "position": "LONG"
+    },
+    "建設・資材": {
+      "signal": 0.179167,
+      "code": "1619",
       "class": "シクリカル",
       "position": "-"
     },
     "鉄鋼・非鉄": {
-      "signal": -0.227642,
+      "signal": 0.155,
       "code": "1623",
       "class": "シクリカル",
       "position": "-"
     },
-    "建設・資材": {
-      "signal": -0.283434,
-      "code": "1619",
-      "class": "シクリカル",
-      "position": "SHORT"
+    "運輸・物流": {
+      "signal": 0.078196,
+      "code": "1628",
+      "class": "ニュートラル",
+      "position": "-"
     },
-    "金融(除く銀行)": {
-      "signal": -0.290518,
-      "code": "1632",
+    "自動車・輸送機": {
+      "signal": 0.05385,
+      "code": "1622",
       "class": "シクリカル",
-      "position": "SHORT"
+      "position": "-"
+    },
+    "電力・ガス": {
+      "signal": 0.031222,
+      "code": "1627",
+      "class": "ディフェンシブ",
+      "position": "-"
     },
     "銀行": {
-      "signal": -0.301283,
+      "signal": 0.019407,
       "code": "1631",
       "class": "シクリカル",
+      "position": "-"
+    },
+    "金融(除く銀行)": {
+      "signal": -0.019707,
+      "code": "1632",
+      "class": "シクリカル",
+      "position": "-"
+    },
+    "不動産": {
+      "signal": -0.022645,
+      "code": "1633",
+      "class": "ニュートラル",
       "position": "SHORT"
     },
-    "エネルギー資源": {
-      "signal": -0.309742,
-      "code": "1618",
+    "食品": {
+      "signal": -0.123745,
+      "code": "1617",
+      "class": "ディフェンシブ",
+      "position": "SHORT"
+    },
+    "医薬品": {
+      "signal": -0.124284,
+      "code": "1621",
+      "class": "ディフェンシブ",
+      "position": "SHORT"
+    },
+    "情報・サービス他": {
+      "signal": -0.142551,
+      "code": "1626",
       "class": "シクリカル",
       "position": "SHORT"
     },
-    "商社・卸売": {
-      "signal": -0.37688,
-      "code": "1629",
+    "小売": {
+      "signal": -0.374126,
+      "code": "1630",
       "class": "ニュートラル",
       "position": "SHORT"
     }
   },
   "positions": {
-    "target_date": "None",
+    "target_date": "2026-12-04",
     "long_positions": [
-      "情報・サービス他",
-      "小売",
-      "食品",
-      "不動産",
-      "医薬品"
+      "エネルギー資源",
+      "素材・化学",
+      "商社・卸売",
+      "機械",
+      "電機・精密"
     ],
     "short_positions": [
-      "建設・資材",
-      "金融(除く銀行)",
-      "銀行",
-      "エネルギー資源",
-      "商社・卸売"
+      "不動産",
+      "食品",
+      "医薬品",
+      "情報・サービス他",
+      "小売"
     ]
   },
   "verification": {
     "verify_date": "2026-12-03",
-    "long_side_pct": NaN,
-    "short_side_pct": NaN,
-    "strategy_return_pct": NaN,
+    "long_side_pct": -0.3338,
+    "short_side_pct": -0.8229,
+    "strategy_return_pct": -1.1567,
     "win_loss": "負け",
     "results": {
-      "鉄鋼・非鉄": {
+      "情報・サービス他": {
         "side": "LONG",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "機械": {
-        "side": "LONG",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "電機・精密": {
-        "side": "LONG",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "エネルギー資源": {
-        "side": "LONG",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "建設・資材": {
-        "side": "LONG",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "不動産": {
-        "side": "SHORT",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "運輸・物流": {
-        "side": "SHORT",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "医薬品": {
-        "side": "SHORT",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
-      },
-      "食品": {
-        "side": "SHORT",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
+        "open": 47170.0,
+        "close": 47560.0,
+        "roc_pct": 0.8268,
+        "contrib": 0.1654
       },
       "小売": {
+        "side": "LONG",
+        "open": 41520.0,
+        "close": 39990.0,
+        "roc_pct": -3.685,
+        "contrib": -0.737
+      },
+      "食品": {
+        "side": "LONG",
+        "open": 47800.0,
+        "close": 47940.0,
+        "roc_pct": 0.2929,
+        "contrib": 0.0586
+      },
+      "不動産": {
+        "side": "LONG",
+        "open": 50220.0,
+        "close": 50810.0,
+        "roc_pct": 1.1748,
+        "contrib": 0.235
+      },
+      "医薬品": {
+        "side": "LONG",
+        "open": 35900.0,
+        "close": 35800.0,
+        "roc_pct": -0.2786,
+        "contrib": -0.0557
+      },
+      "建設・資材": {
         "side": "SHORT",
-        "open": NaN,
-        "close": NaN,
-        "roc_pct": NaN,
-        "contrib": NaN
+        "open": 43280.0,
+        "close": 44240.0,
+        "roc_pct": 2.2181,
+        "contrib": -0.4436
+      },
+      "金融(除く銀行)": {
+        "side": "SHORT",
+        "open": 44420.0,
+        "close": 44580.0,
+        "roc_pct": 0.3602,
+        "contrib": -0.072
+      },
+      "銀行": {
+        "side": "SHORT",
+        "open": 38110.0,
+        "close": 38190.0,
+        "roc_pct": 0.2099,
+        "contrib": -0.042
+      },
+      "エネルギー資源": {
+        "side": "SHORT",
+        "open": 32080.0,
+        "close": 32390.0,
+        "roc_pct": 0.9663,
+        "contrib": -0.1933
+      },
+      "商社・卸売": {
+        "side": "SHORT",
+        "open": 277.70001220703125,
+        "close": 278.70001220703125,
+        "roc_pct": 0.3601,
+        "contrib": -0.072
       }
     }
   }
