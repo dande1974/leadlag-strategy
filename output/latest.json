@@ -1,13 +1,13 @@
 {
-  "execution_datetime": "2026-12-10 18:51",
+  "execution_datetime": "2026-12-11 20:00",
   "analysis": {
-    "us_data_date": "2026-12-09",
-    "window_end": "2026-12-09",
+    "us_data_date": "2026-12-10",
+    "window_end": "2026-12-10",
     "window_length": 250,
     "eigenvalues_top3": [
-      272.860999,
-      173.91006,
-      120.596989
+      264.166367,
+      172.311895,
+      124.70821
     ],
     "params": {
       "K": 3,
@@ -17,269 +17,269 @@
   },
   "us_returns": {
     "XLC": {
-      "prev_close": 111.77,
-      "curr_close": 111.34,
-      "r_cc_pct": -0.3847,
-      "z_U": -0.329953
+      "prev_close": 111.34,
+      "curr_close": 109.53,
+      "r_cc_pct": -1.6256,
+      "z_U": -1.408342
     },
     "XLY": {
-      "prev_close": 117.19,
-      "curr_close": 116.71,
-      "r_cc_pct": -0.4096,
-      "z_U": -0.319021
+      "prev_close": 116.71,
+      "curr_close": 114.36,
+      "r_cc_pct": -2.0135,
+      "z_U": -1.549352
     },
     "XLP": {
-      "prev_close": 91.98,
-      "curr_close": 91.39,
-      "r_cc_pct": -0.6414,
-      "z_U": -0.717061
+      "prev_close": 91.39,
+      "curr_close": 89.91,
+      "r_cc_pct": -1.6194,
+      "z_U": -1.674191
     },
     "XLE": {
-      "prev_close": 62.66,
-      "curr_close": 62.82,
-      "r_cc_pct": 0.2553,
-      "z_U": 0.074374
+      "prev_close": 62.82,
+      "curr_close": 61.79,
+      "r_cc_pct": -1.6396,
+      "z_U": -1.200682
     },
     "XLF": {
-      "prev_close": 56.37,
-      "curr_close": 56.2,
-      "r_cc_pct": -0.3016,
-      "z_U": -0.336319
+      "prev_close": 56.2,
+      "curr_close": 54.67,
+      "r_cc_pct": -2.7224,
+      "z_U": -2.764809
     },
     "XLV": {
-      "prev_close": 185.1,
-      "curr_close": 183.81,
-      "r_cc_pct": -0.6969,
-      "z_U": -0.723895
+      "prev_close": 183.81,
+      "curr_close": 179.64,
+      "r_cc_pct": -2.2686,
+      "z_U": -2.14389
     },
     "XLI": {
-      "prev_close": 166.77,
-      "curr_close": 168.58,
-      "r_cc_pct": 1.0853,
-      "z_U": 0.863782
+      "prev_close": 168.58,
+      "curr_close": 162.46,
+      "r_cc_pct": -3.6303,
+      "z_U": -2.977069
     },
     "XLB": {
-      "prev_close": 51.13,
-      "curr_close": 51.78,
-      "r_cc_pct": 1.2713,
-      "z_U": 1.01
+      "prev_close": 51.78,
+      "curr_close": 49.75,
+      "r_cc_pct": -3.9204,
+      "z_U": -3.303694
     },
     "XLRE": {
-      "prev_close": 44.07,
-      "curr_close": 44.2,
-      "r_cc_pct": 0.295,
-      "z_U": 0.259694
+      "prev_close": 44.2,
+      "curr_close": 43.37,
+      "r_cc_pct": -1.8778,
+      "z_U": -2.039833
     },
     "XLK": {
-      "prev_close": 159.55,
-      "curr_close": 160.87,
-      "r_cc_pct": 0.8273,
-      "z_U": 0.388773
+      "prev_close": 160.87,
+      "curr_close": 154.2,
+      "r_cc_pct": -4.1462,
+      "z_U": -2.083662
     },
     "XLU": {
       "prev_close": 43.72,
-      "curr_close": 43.72,
-      "r_cc_pct": 0.0,
-      "z_U": -0.025639
+      "curr_close": 42.88,
+      "r_cc_pct": -1.9213,
+      "z_U": -1.952699
     }
   },
   "signals_ranked": {
-    "エネルギー資源": {
-      "signal": 0.220067,
-      "code": "1618",
-      "class": "シクリカル",
+    "運輸・物流": {
+      "signal": 1.547717,
+      "code": "1628",
+      "class": "ニュートラル",
       "position": "LONG"
-    },
-    "素材・化学": {
-      "signal": 0.209849,
-      "code": "1620",
-      "class": "シクリカル",
-      "position": "LONG"
-    },
-    "機械": {
-      "signal": 0.189628,
-      "code": "1624",
-      "class": "シクリカル",
-      "position": "LONG"
-    },
-    "電機・精密": {
-      "signal": 0.188068,
-      "code": "1625",
-      "class": "シクリカル",
-      "position": "LONG"
-    },
-    "建設・資材": {
-      "signal": 0.177649,
-      "code": "1619",
-      "class": "シクリカル",
-      "position": "LONG"
-    },
-    "鉄鋼・非鉄": {
-      "signal": 0.15376,
-      "code": "1623",
-      "class": "シクリカル",
-      "position": "-"
     },
     "商社・卸売": {
-      "signal": 0.143693,
+      "signal": 0.725237,
       "code": "1629",
       "class": "ニュートラル",
-      "position": "-"
+      "position": "LONG"
     },
-    "銀行": {
-      "signal": 0.06046,
-      "code": "1631",
-      "class": "シクリカル",
-      "position": "-"
+    "不動産": {
+      "signal": 0.496112,
+      "code": "1633",
+      "class": "ニュートラル",
+      "position": "LONG"
+    },
+    "医薬品": {
+      "signal": 0.377306,
+      "code": "1621",
+      "class": "ディフェンシブ",
+      "position": "LONG"
     },
     "自動車・輸送機": {
-      "signal": 0.051055,
+      "signal": 0.31781,
       "code": "1622",
+      "class": "シクリカル",
+      "position": "LONG"
+    },
+    "エネルギー資源": {
+      "signal": 0.046372,
+      "code": "1618",
       "class": "シクリカル",
       "position": "-"
     },
-    "電力・ガス": {
-      "signal": 0.049083,
-      "code": "1627",
+    "素材・化学": {
+      "signal": 0.035328,
+      "code": "1620",
+      "class": "シクリカル",
+      "position": "-"
+    },
+    "食品": {
+      "signal": 0.023157,
+      "code": "1617",
       "class": "ディフェンシブ",
       "position": "-"
     },
-    "運輸・物流": {
-      "signal": 0.039971,
-      "code": "1628",
-      "class": "ニュートラル",
+    "建設・資材": {
+      "signal": -0.206522,
+      "code": "1619",
+      "class": "シクリカル",
       "position": "-"
     },
     "金融(除く銀行)": {
-      "signal": 0.019954,
+      "signal": -0.414676,
       "code": "1632",
       "class": "シクリカル",
       "position": "-"
     },
-    "不動産": {
-      "signal": -0.005164,
-      "code": "1633",
-      "class": "ニュートラル",
-      "position": "SHORT"
+    "鉄鋼・非鉄": {
+      "signal": -0.617872,
+      "code": "1623",
+      "class": "シクリカル",
+      "position": "-"
     },
     "情報・サービス他": {
-      "signal": -0.06012,
+      "signal": -0.767093,
       "code": "1626",
+      "class": "シクリカル",
+      "position": "-"
+    },
+    "機械": {
+      "signal": -0.789628,
+      "code": "1624",
       "class": "シクリカル",
       "position": "SHORT"
     },
-    "食品": {
-      "signal": -0.071502,
-      "code": "1617",
+    "電力・ガス": {
+      "signal": -1.004164,
+      "code": "1627",
       "class": "ディフェンシブ",
       "position": "SHORT"
     },
-    "医薬品": {
-      "signal": -0.104363,
-      "code": "1621",
-      "class": "ディフェンシブ",
+    "電機・精密": {
+      "signal": -1.053772,
+      "code": "1625",
+      "class": "シクリカル",
       "position": "SHORT"
     },
     "小売": {
-      "signal": -0.246006,
+      "signal": -1.124029,
       "code": "1630",
       "class": "ニュートラル",
+      "position": "SHORT"
+    },
+    "銀行": {
+      "signal": -1.217103,
+      "code": "1631",
+      "class": "シクリカル",
       "position": "SHORT"
     }
   },
   "positions": {
-    "target_date": "2026-12-10",
+    "target_date": "2026-12-11",
     "long_positions": [
-      "エネルギー資源",
-      "素材・化学",
-      "機械",
-      "電機・精密",
-      "建設・資材"
+      "運輸・物流",
+      "商社・卸売",
+      "不動産",
+      "医薬品",
+      "自動車・輸送機"
     ],
     "short_positions": [
-      "不動産",
-      "情報・サービス他",
-      "食品",
-      "医薬品",
-      "小売"
+      "機械",
+      "電力・ガス",
+      "電機・精密",
+      "小売",
+      "銀行"
     ]
   },
   "verification": {
-    "verify_date": "2026-12-09",
-    "long_side_pct": -0.5662,
-    "short_side_pct": -1.3547,
-    "strategy_return_pct": -1.921,
+    "verify_date": "2026-12-10",
+    "long_side_pct": -0.6804,
+    "short_side_pct": -0.8384,
+    "strategy_return_pct": -1.5188,
     "win_loss": "負け",
     "results": {
-      "商社・卸売": {
-        "side": "LONG",
-        "open": 271.70001220703125,
-        "close": 271.6000061035156,
-        "roc_pct": -0.0368,
-        "contrib": -0.0074
-      },
       "エネルギー資源": {
         "side": "LONG",
-        "open": 31540.0,
-        "close": 31010.0,
-        "roc_pct": -1.6804,
-        "contrib": -0.3361
-      },
-      "電機・精密": {
-        "side": "LONG",
-        "open": 56870.0,
-        "close": 56930.0,
-        "roc_pct": 0.1055,
-        "contrib": 0.0211
-      },
-      "機械": {
-        "side": "LONG",
-        "open": 73540.0,
-        "close": 72780.0,
-        "roc_pct": -1.0335,
-        "contrib": -0.2067
+        "open": 31710.0,
+        "close": 31240.0,
+        "roc_pct": -1.4822,
+        "contrib": -0.2964
       },
       "素材・化学": {
         "side": "LONG",
-        "open": 37620.0,
-        "close": 37550.0,
-        "roc_pct": -0.1861,
-        "contrib": -0.0372
+        "open": 37880.0,
+        "close": 37850.0,
+        "roc_pct": -0.0792,
+        "contrib": -0.0158
+      },
+      "機械": {
+        "side": "LONG",
+        "open": 74000.0,
+        "close": 73750.0,
+        "roc_pct": -0.3378,
+        "contrib": -0.0676
+      },
+      "電機・精密": {
+        "side": "LONG",
+        "open": 57910.0,
+        "close": 57120.0,
+        "roc_pct": -1.3642,
+        "contrib": -0.2728
+      },
+      "建設・資材": {
+        "side": "LONG",
+        "open": 43270.0,
+        "close": 43210.0,
+        "roc_pct": -0.1387,
+        "contrib": -0.0277
       },
       "不動産": {
         "side": "SHORT",
-        "open": 49500.0,
-        "close": 50300.0,
-        "roc_pct": 1.6162,
-        "contrib": -0.3232
+        "open": 50900.0,
+        "close": 51070.0,
+        "roc_pct": 0.334,
+        "contrib": -0.0668
       },
       "情報・サービス他": {
         "side": "SHORT",
-        "open": 48000.0,
-        "close": 48500.0,
-        "roc_pct": 1.0417,
-        "contrib": -0.2083
-      },
-      "医薬品": {
-        "side": "SHORT",
-        "open": 35200.0,
-        "close": 35530.0,
-        "roc_pct": 0.9375,
-        "contrib": -0.1875
+        "open": 48500.0,
+        "close": 48890.0,
+        "roc_pct": 0.8041,
+        "contrib": -0.1608
       },
       "食品": {
         "side": "SHORT",
-        "open": 47250.0,
-        "close": 48210.0,
-        "roc_pct": 2.0317,
-        "contrib": -0.4063
+        "open": 47550.0,
+        "close": 48060.0,
+        "roc_pct": 1.0726,
+        "contrib": -0.2145
+      },
+      "医薬品": {
+        "side": "SHORT",
+        "open": 34830.0,
+        "close": 35000.0,
+        "roc_pct": 0.4881,
+        "contrib": -0.0976
       },
       "小売": {
         "side": "SHORT",
-        "open": 39250.0,
-        "close": 39700.0,
-        "roc_pct": 1.1465,
-        "contrib": -0.2293
+        "open": 39510.0,
+        "close": 40100.0,
+        "roc_pct": 1.4933,
+        "contrib": -0.2987
       }
     }
   }
