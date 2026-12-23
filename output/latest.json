@@ -1,13 +1,13 @@
 {
-  "execution_datetime": "2026-12-22 11:47",
+  "execution_datetime": "2026-12-23 10:32",
   "analysis": {
     "us_data_date": "2026-12-21",
     "window_end": "2026-12-18",
     "window_length": 250,
     "eigenvalues_top3": [
-      414.478692,
-      171.694096,
-      108.458714
+      414.478647,
+      171.694117,
+      108.458565
     ],
     "params": {
       "K": 3,
@@ -85,31 +85,31 @@
   },
   "signals_ranked": {
     "商社・卸売": {
-      "signal": 0.180746,
+      "signal": 0.180747,
       "code": "1629",
       "class": "ニュートラル",
       "position": "LONG"
     },
     "エネルギー資源": {
-      "signal": 0.123486,
+      "signal": 0.123485,
       "code": "1618",
       "class": "シクリカル",
       "position": "LONG"
     },
     "銀行": {
-      "signal": 0.084817,
+      "signal": 0.084818,
       "code": "1631",
       "class": "シクリカル",
       "position": "LONG"
     },
     "金融(除く銀行)": {
-      "signal": 0.067109,
+      "signal": 0.06711,
       "code": "1632",
       "class": "シクリカル",
       "position": "LONG"
     },
     "機械": {
-      "signal": 0.055397,
+      "signal": 0.055396,
       "code": "1624",
       "class": "シクリカル",
       "position": "LONG"
@@ -175,7 +175,7 @@
       "position": "SHORT"
     },
     "不動産": {
-      "signal": -0.286298,
+      "signal": -0.286299,
       "code": "1633",
       "class": "ニュートラル",
       "position": "SHORT"
@@ -188,7 +188,7 @@
     }
   },
   "positions": {
-    "target_date": "2026-12-22",
+    "target_date": "2026-12-23",
     "long_positions": [
       "商社・卸売",
       "エネルギー資源",
@@ -206,11 +206,25 @@
   },
   "verification": {
     "verify_date": "2026-12-18",
-    "long_side_pct": -0.3487,
-    "short_side_pct": -0.8536,
-    "strategy_return_pct": -1.2022,
+    "long_side_pct": 0.1686,
+    "short_side_pct": -0.5606,
+    "strategy_return_pct": -0.392,
     "win_loss": "負け",
     "results": {
+      "商社・卸売": {
+        "side": "LONG",
+        "open": 265.5,
+        "close": 266.8999938964844,
+        "roc_pct": 0.5273,
+        "contrib": 0.1055
+      },
+      "エネルギー資源": {
+        "side": "LONG",
+        "open": 29875.0,
+        "close": 30040.0,
+        "roc_pct": 0.5523,
+        "contrib": 0.1105
+      },
       "銀行": {
         "side": "LONG",
         "open": 35000.0,
@@ -218,33 +232,19 @@
         "roc_pct": -1.3143,
         "contrib": -0.2629
       },
-      "電機・精密": {
+      "金融(除く銀行)": {
         "side": "LONG",
-        "open": 58000.0,
-        "close": 57870.0,
-        "roc_pct": -0.2241,
-        "contrib": -0.0448
+        "open": 41520.0,
+        "close": 41900.0,
+        "roc_pct": 0.9152,
+        "contrib": 0.183
       },
-      "小売": {
+      "機械": {
         "side": "LONG",
-        "open": 38340.0,
-        "close": 38430.0,
-        "roc_pct": 0.2347,
-        "contrib": 0.0469
-      },
-      "電力・ガス": {
-        "side": "LONG",
-        "open": 12440.0,
-        "close": 12370.0,
-        "roc_pct": -0.5627,
-        "contrib": -0.1125
-      },
-      "情報・サービス他": {
-        "side": "LONG",
-        "open": 48770.0,
-        "close": 48830.0,
-        "roc_pct": 0.123,
-        "contrib": 0.0246
+        "open": 73900.0,
+        "close": 74020.0,
+        "roc_pct": 0.1624,
+        "contrib": 0.0325
       },
       "医薬品": {
         "side": "SHORT",
@@ -253,12 +253,19 @@
         "roc_pct": 1.6299,
         "contrib": -0.326
       },
-      "自動車・輸送機": {
+      "小売": {
         "side": "SHORT",
-        "open": 35880.0,
-        "close": 36300.0,
-        "roc_pct": 1.1706,
-        "contrib": -0.2341
+        "open": 38340.0,
+        "close": 38430.0,
+        "roc_pct": 0.2347,
+        "contrib": -0.0469
+      },
+      "情報・サービス他": {
+        "side": "SHORT",
+        "open": 48770.0,
+        "close": 48830.0,
+        "roc_pct": 0.123,
+        "contrib": -0.0246
       },
       "不動産": {
         "side": "SHORT",
@@ -267,19 +274,12 @@
         "roc_pct": 0.1957,
         "contrib": -0.0391
       },
-      "商社・卸売": {
+      "食品": {
         "side": "SHORT",
-        "open": 265.5,
-        "close": 266.8999938964844,
-        "roc_pct": 0.5273,
-        "contrib": -0.1055
-      },
-      "運輸・物流": {
-        "side": "SHORT",
-        "open": 22840.0,
-        "close": 23010.0,
-        "roc_pct": 0.7443,
-        "contrib": -0.1489
+        "open": 46800.0,
+        "close": 47090.0,
+        "roc_pct": 0.6197,
+        "contrib": -0.1239
       }
     }
   }
